@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "nombre": "Zapatillas Urbanas",
+    "precio": 45000,
+    "categoria": "calzado",
+    "descripcion": "Zapatillas cómodas para el uso diario con suela antideslizante."
+  },
+  {
+    "id": "2",
+    "nombre": "Remera Manga Corta",
+    "precio": 18000,
+    "categoria": "indumentaria",
+    "descripcion": "Remera 100% algodón, suave y fresca para el verano."
+  },
+  {
+    "id": "3",
+    "nombre": "Mochila Deportiva",
+    "precio": 32000,
+    "categoria": "accesorios",
+    "descripcion": "Mochila impermeable con compartimento para notebook de 15 pulgadas."
+  }
+]
