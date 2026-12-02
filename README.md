@@ -1,16 +1,18 @@
-# React + Vite
+# Mi Tienda Online - Proyecto Final React JS (Talento Tech)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web de comercio electrónico desarrollada con **React**, **React Router**, **Context API** y **Firebase (Authentication y Cloud Firestore)**.
 
-Currently, two official plugins are available:
+## Enlaces del Proyecto
+- **Sitio en Producción (Vercel):** https://entrega-luislayco.vercel.app
+- **Repositorio (GitHub):** https://github.com/luislayco/Entrega
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Credenciales de Administrador (Panel CRUD)
+- **Correo:** `admin@gmail.com`
+- **Contraseña:** `admin123`
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Funcionalidades Principales
+- Catálogo dinámico conectado a Cloud Firestore con búsqueda en tiempo real y paginación.
+- Vista de detalle por producto con carga de imágenes mediante URL y respaldo automático.
+- Carrito de compras global gestionado con Context API (`+`, `-`, eliminar ítem y vaciar carrito).
+- Autenticación de usuarios y protección de rutas (`/admin`) mediante Firebase Auth.
+- Panel de Administración completo (Crear, Leer, Actualizar y Eliminar productos).
